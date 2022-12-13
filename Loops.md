@@ -5,4 +5,4 @@ THere are many loops in java
 2. Do While
 
 
-[test](https://www.w3schools.com/java/java_for_loop.asp)
+[For Loop](https://www.w3schools.com/java/java_for_loop.asp)
