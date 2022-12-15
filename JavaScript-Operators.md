@@ -12,4 +12,4 @@ Logical Operators
 
 Conditional Operators
 
-(https://www.w3schools.com/jsref/jsref_operators.asp)
+[Types of operators](https://www.w3schools.com/jsref/jsref_operators.asp)
