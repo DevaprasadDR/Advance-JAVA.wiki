@@ -5,10 +5,10 @@ Arrays are used to store multiple values in a single variable, instead of declar
 In array,values will be stored continuously.
 
 To declare an array, define the variable type with square brackets.
-    datatype [] variable-name
+    **datatype [] variable-name**
 
 Initialize the array;
-    variable-name = new datatype [];
+    **variable-name = new datatype [];**
 
 Array indexes start with 0
     [0] is the first element. [1] is the second element
