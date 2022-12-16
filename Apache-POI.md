@@ -6,6 +6,8 @@ Apache POI (Poor Obfuscation Implementation) is a Java API for reading and writi
 
 **XSSF (XML SpreadSheet Format) Implementation**: It denotes an API that is working with Excel 2007 or later versions.
 
+**Data driven testing**: It means we run testcase or execute testcase with multiple set of data.
+
 **## Interfaces**
 
 * **Workbook:** It represents an Excel Workbook. It is an interface implement by HSSFWorkbook and XSSFWorkbook.
