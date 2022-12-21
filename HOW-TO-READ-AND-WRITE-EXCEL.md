@@ -25,4 +25,19 @@ Apache POI (Poor Obfuscation Implementation) is a Java API for reading and writi
 * **XSSFRow:** It is a class representing a row in the sheet of XLSX file.
 * **XSSFCell:** It is a class representing a cell in a row of XLSX file.
 
+![image](https://user-images.githubusercontent.com/119489842/208853719-3c2eeb0b-ec9a-451a-9add-af5b11e33346.png)
+
+
 # **Dependencies**
+
+    implementation group: 'org.apache.poi', name: 'poi', version: '5.2.3'
+
+    implementation group: 'org.apache.logging.log4j', name: 'log4j-core', version: '2.19.0'
+
+    implementation group: 'org.apache.poi', name: 'poi-ooxml', version: '5.2.3'
+
+    implementation group: 'org.apache.commons', name: 'commons-collections4', version: '4.4'
+
+    implementation group: 'org.apache.xmlbeans', name: 'xmlbeans', version: '5.1.1'
+
+    implementation group: 'org.apache.poi', name: 'poi-ooxml-lite', version: '5.2.3'
